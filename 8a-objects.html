@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let basketballProject={
+        //     name:'basketball',
+        //     price:2095
+        // };
+        // basketballProject.price+=500;
+        // basketballProject.deliveryTime = '3 days';
+        // console.log(basketballProject);
+        let product1={
+            name:'orange',
+            price:100
+        };
+        let product2={
+            name:'orange',
+            price:100
+        };
+        function comparePrice(p1,p2){
+            if (p1.price>p2.price){
+                return p1.name
+            }else {return p2.name}
+        };
+        function isSameProduct(p1,p2){
+            if (p1.name === p2.name && p1.price === p2.price){
+                return true
+            } else {return false}
+        };
+        console.log(isSameProduct(product1,product2));
+    </script>
+</body>
+</html>

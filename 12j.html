@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12j</title>
+</head>
+<body>
+<button class="js-button">Start</button>
+<p><button class="js-add-to-cart">Add to cart</button></p>      
+<p class="messageText"></p>
+<button onclick="messages++">Add</button>
+<button onclick="messages--" >Remove</button>
+<script>
+
+// const multiply = (numb1,numb2) =>{
+//     return numb1*numb2;
+// }
+
+// console.log(multiply(7,10));
+
+
+// const multiply = (numb1,numb2) => numb1*numb2;
+
+// console.log(multiply(9,9));
+/*
+function countPositive(arr){
+    let counter = 0 
+    arr.forEach(element => {
+        if (element>0){
+            counter ++;
+        }
+        });
+    console.log(counter);
+}
+const arr1 = [-2,3,-5,7,10]
+countPositive(arr1);
+
+*/ 
+/*
+function addNum(arr,num){
+    console.log(arr.map(value=>value+num));
+};
+addNum([1,2,4],9);
+*/
+/*
+function removeEgg(arr){
+    return arr.filter(value => value !== 'egg');
+};
+console.log(removeEgg(['apple','banana','egg']));
+*/
+// 12o
+/*
+const food = ['egg','egg','egg','apple']
+function eggRemover(arr){
+    counter = 0;
+    return arr.filter(value => {
+        if (value === 'egg' && counter<2){
+            counter++;
+            return false;
+        }
+        return true;
+    });
+};
+console.log(eggRemover(food));
+*/
+
+// 12p
+
+// function updateButton(){
+//     const button = document.querySelector('.js-button')
+//     button.addEventListener('click',()=>{setTimeout(()=>{button.innerHTML='Finished';},1000);
+// });
+// };
+// updateButton();
+
+
+// 12d
+
+// function updateButton(){
+//     const button = document.querySelector('.js-button')
+//     button.addEventListener('click',()=>{
+//     button.innerHTML = 'Loading ...';
+//     setInterval(()=>{button.innerHTML = 'Finished';},1000)
+//     });
+    
+// };
+// updateButton();
+
+// 12e
+// function updateMessage(){
+//     const text1 = document.querySelector('.messageText');
+//     const button = document.querySelector('.js-add-to-cart');
+//     button.addEventListener('click',()=>{
+//         text1.innerHTML='Added';
+//         setTimeout(()=>{text1.innerHTML='';},2000)
+//     });
+        
+// };
+// updateMessage();
+
+// 12f
+
+// let timeoutId;
+// function updateMessage(){
+//     const text = document.querySelector('.messageText');
+//     const button = document.querySelector('.js-add-to-cart');
+//     button.addEventListener('click',()=>{
+//     text.innerHTML = 'Added';
+//     clearTimeout(timeoutId);
+//     timeoutId = setTimeout(()=>{text.innerHTML = '';},2000);
+//     });
+   
+// };
+
+// updateMessage();
+
+
+// // 12g
+// let messages = 2;
+// setInterval(()=>{
+//     if (document.title === 'App' && messages>0){
+//         document.title = `(${messages}) New messages`
+//     }else {
+//         document.title = 'App';
+//     }
+
+// },1000)
+
+</script>
+    </body>
+</html>

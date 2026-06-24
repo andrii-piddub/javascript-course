@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App</title>
+</head>
+<body>
+<button onclick="updateButton();" class="js-button">Start</button>
+<p><button onclick="updateMessage()">Add to cart</button></p>      
+<p class="messageText"></p>
+<button onclick="messages++">Add</button>
+<button onclick="messages--" >Remove</button>
+<script>
+    /*
+    const add = function(){
+        console.log(2+3);
+    }
+    add();
+    add();
+
+    function runTwice(fun){
+        fun();
+        fun();
+    }
+    runTwice(add);
+    runTwice(function(){console.log('12b');});
+    */
+
+// 12c
+
+    /*
+function updateButton(){
+    const button = document.querySelector('.js-button')
+    setInterval(function(){button.innerHTML='Finished';},1000)
+}
+*/
+
+// 12d
+/*
+function updateButton(){
+    const button = document.querySelector('.js-button')
+    button.innerHTML = 'Loading ...';
+    setInterval(function(){button.innerHTML = 'Finished';},1000)
+}
+*/
+
+// 12e
+// function updateMessage(){
+//     const text1 = document.querySelector('.messageText');
+//     text1.innerHTML='Added';
+//     setTimeout(function(){text1.innerHTML='';},2000)
+// }
+
+// 12f
+/*
+let timeoutId;
+function updateMessage(){
+    const text = document.querySelector('.messageText');
+    text.innerHTML = 'Added';
+    clearTimeout(timeoutId)
+    timeoutId = setTimeout(function(){text.innerHTML = '';},2000);
+}
+*/
+
+// 12g
+// let messages = 2;
+// setInterval(function(){
+//     if (document.title === 'App' && messages>0){
+//         document.title = `(${messages}) New messages`
+//     }else {
+//         document.title = 'App';
+//     }
+
+// },1000)
+
+</script>
+</body>
+</html>

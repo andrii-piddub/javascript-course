@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11a</title>
+</head>
+<body>
+    <script>
+        /*
+        const nums1 = ['hi','hello','good']
+        const nums2 = [1,20,22,24,28];
+        function getLastValue(array){
+            const lastIndex = array.length-1
+            console.log(array[lastIndex])
+        };
+        function arraySwap(array){
+            const len = array.length-1;
+            const first = array[0];
+            const last = array[len];
+            array[0] = last;
+            array[len] = first;
+
+        };
+        arraySwap(nums1);
+        arraySwap(nums2);
+        console.log(nums1);
+        console.log(nums2); 
+        */
+        /*
+       for (let i = 0; i<=10; i+=2){
+        console.log(i)
+       } */
+        /*
+       for (let i = 5; i>=0; i--){
+        console.log(i);
+       } */
+        /*
+       let i = 0;
+      while (i<=10){
+        console.log(i);
+        i+=2;
+        
+      }
+        */
+    /*       let i = 5
+       while (i>=0){
+        console.log(i);
+        i--
+       }
+    */
+   /*
+    const nums1 = [1,2,3]
+    const nums2 = []
+    for(let i = 0; i<=nums1.length-1; i++){
+        const num = nums1[i];
+        nums2.push(num+1);
+    }
+    console.log(nums2);
+    */
+    /*
+    const array1 = [-1,0,1,100]
+   const array2 = []
+   function addOne(array){
+    for (let i = 0; i<array1.length;i++){
+        let num = array1[i]
+        array2.push(num+1)
+    }
+    console.log(array2)
+   };
+   addOne(array1)
+   */
+  /*
+   const nums1 = [1,2,4]
+   const nums2 = []
+   function addNum(array,numb){
+    for (let i = 0; i<nums1.length; i++){
+        let num = nums1[i];
+        nums2.push(num+numb)
+    }
+    console.log(nums2)
+   };
+   addNum(nums1,9);
+   */
+  /*
+   const arr1 = [1,2,3]
+   const arr2 = [4,5,6]
+   const arr3 = []
+function  addArrays(array1, array2){
+    for (let i = 0; i<array1.length;i++){
+        let num = array1[i]+array2[i]
+        arr3.push(num)
+    };
+    console.log(arr3);
+   };
+   addArrays(arr1,arr2)
+   */
+  /*
+    const arr1 = [1,3,56,7, -3,0,-4];
+    let numb1 = 0
+   function CountPositive(array){
+    for (let i = 0; i<array.length; i++){
+        if (array[i]>0){
+            numb1++
+        }
+    }
+    console.log(numb1)
+   };
+   CountPositive(arr1);
+
+*/
+/*
+const arr1 = [3,2,1]
+let obj1 = {}
+function minMax(nums){
+    let maxNum = null
+    let minNum = null
+    for (let i = 0; i<nums.length; i++){
+        if (maxNum<nums[i] || maxNum === null){
+            maxNum = nums[i]
+        };
+        if (minNum>nums[i] || minNum === null){
+            minNum = nums[i]
+        };
+    };
+  
+    obj1.max = maxNum;
+    obj1.min = minNum;
+    console.log(obj1);
+};
+minMax(arr1);
+*/
+
+
+const arr1= ['apple','banana','orange']
+function countWords(arr){
+    let obj1={}
+    for (let i = 0; i<arr.length; i++){
+         if(obj1[arr[i]]){
+            obj1[arr[i]]++;
+        } else { obj1[arr[i]]=1;
+        }
+    };
+    console.log(obj1);
+}
+    countWords(arr1);
+   </script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11o</title>
+</head>
+<body>
+    
+
+<script>
+/*
+const arrayString = ['hello', 'search', 'world','search']
+    let counter = -1
+    for (let i = 0; i<arrayString.length; i++){
+        if (arrayString[i] === 'search'){
+            counter = i
+            break;
+        };
+    };
+    console.log(counter);
+    */
+   /*
+   const array1 = ['one','two','three','four','five','three']
+   function findIndex(array, word){
+    let firstIndex = -1
+    for (let i = 0; i<array.length; i++){
+        if (array[i] === word){
+            firstIndex = i;
+            return firstIndex;
+        }
+    }
+    return firstIndex;
+   }
+
+   console.log(findIndex(array1,'fox'));
+   */
+  /*
+const array1 = ['apple','egg','bread','orange','egg','egg','egg']
+function removeEgg(foods){
+    let array2 = [];
+    let counter = 0 
+    let array3 = foods.slice(); 
+    array3 = array3.reverse()
+    for (let i = 0; i < foods.length; i++){
+        let element = array3[i];
+        if(element === 'egg' && counter <2){
+            counter++;
+            continue
+        }
+        array2.push(element);
+    }
+    array2 = array2.reverse()
+    return array2;
+
+}
+console.log(removeEgg(array1));
+console.log(array1);
+*/
+/*
+const array1 = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
+function FizzBuzz(array){
+    let array2 = []
+    for (let i = 0; i<array.length; i++){
+        let element = array[i];
+        if (element % 3 === 0 && element % 5 === 0){
+            array2.push('FizzBuzz')
+        } else if (element % 5 === 0){
+            array2.push('Buzz')          
+        }  else if (element % 3 === 0){
+            array2.push('Fizz')
+        } else {
+            array2.push(element)
+        }
+    }
+    return array2;
+
+
+}
+console.log(FizzBuzz(array1));
+*/
+
+const array1 = ['apple','egg','orange','egg','egg','orange']
+function findIndex(array, word){
+    let firstIndex = -1
+    for (let i = 0; i<array.length; i++){
+        if (array[i] === word){
+            firstIndex = i;
+            return firstIndex;
+        }
+    }
+    return firstIndex;
+   }
+function unique(array){
+    let array2 = []
+
+    for (let i = 0; i<array.length; i++){
+        let element = array[i];
+        if (findIndex(array,element) === i){
+            array2.push(element);
+        };
+    };
+    return array2;
+}
+console.log(unique(array1));
+
+
+
+</script>
+</body>
+</html>

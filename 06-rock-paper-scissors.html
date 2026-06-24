@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <p>Rock Paper Scissors</p>
+    <button onclick="
+    let randomNumber = Math.random();
+    let computerNumber = '';
+    let result ='';
+    if (randomNumber >=0 && randomNumber<=1/3) {computerNumber = 'rock'}
+    else if (randomNumber>=1/3 && randomNumber<=2/3) {computerNumber='paper'}
+    else if (randomNumber>=2/3 && randomNumber<=1) {computerNumber='scissors'};
+
+    if (computerNumber === 'rock') {result = 'Tie'}
+    else if (computerNumber ==='paper') {result='You loose'}
+    else if (computerNumber==='scissors') {result='You win'};
+
+    alert(`You picked rock. Computer picked ${computerNumber}. ${result}`);
+    ">Rock</button>
+    <button onclick="
+    let randomNumber = Math.random();
+    let computerNumber = '';
+    let result ='';
+    if (randomNumber >=0 && randomNumber<=1/3) {computerNumber = 'rock'}
+    else if (randomNumber>=1/3 && randomNumber<=2/3) {computerNumber='paper'}
+    else if (randomNumber>=2/3 && randomNumber<=1) {computerNumber='scissors'};
+
+    if (computerNumber === 'rock') {result = 'You win'}
+    else if (computerNumber ==='paper') {result='Tie'}
+    else if (computerNumber==='scissors') {result='You loose'};
+
+    alert(`You picked Paper. Computer picked ${computerNumber}. ${result}`);"
+    >Paper</button>
+    <button onclick="   
+    let randomNumber = Math.random();
+    let computerNumber = '';
+    let result ='';
+    if (randomNumber >=0 && randomNumber<=1/3) {computerNumber = 'rock'}
+    else if (randomNumber>=1/3 && randomNumber<=2/3) {computerNumber='paper'}
+    else if (randomNumber>=2/3 && randomNumber<=1) {computerNumber='scissors'};
+
+    if (computerNumber === 'rock') {result = 'You loose'}
+    else if (computerNumber ==='paper') {result='You win'}
+    else if (computerNumber==='scissors') {result='Tie'};
+
+    alert(`You picked Scissors. Computer picked ${computerNumber}. ${result}`);"
+    ">Scissors</button>
+
+</body>
+</html>
